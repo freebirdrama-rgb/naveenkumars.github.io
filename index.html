@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naveen Kumar S - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Left Sidebar Navigation -->
+    <aside class="sidebar">
+        <div class="sidebar-header">
+           <div class="profile-image">
+    <img src="profile.png" alt="Naveen Kumar S">
+    <i class="fas fa-user-circle"></i>
+</div>
+            <h2>Naveen Kumar S</h2>
+            <p class="subtitle">Embedded Systems Engineer</p>
+        </div>
+
+        <nav class="sidebar-nav">
+            <button class="nav-item active" onclick="openTab(event, 'about')">
+                <i class="fas fa-user"></i>
+                <span>About Me</span>
+            </button>
+            <button class="nav-item" onclick="openTab(event, 'skills')">
+                <i class="fas fa-code"></i>
+                <span>Skills</span>
+            </button>
+            <button class="nav-item" onclick="openTab(event, 'projects')">
+                <i class="fas fa-project-diagram"></i>
+                <span>Projects</span>
+            </button>
+            <button class="nav-item" onclick="openTab(event, 'contact')">
+                <i class="fas fa-id-card"></i>
+                <span>Contact</span>
+            </button>
+        </nav>
+
+        <div class="sidebar-footer">
+            <div class="social-links">
+                <a href="tel:+919655547920" title="Phone"><i class="fas fa-phone"></i></a>
+                <a href="mailto:naveenkumars200320@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+                <a href="https://linkedin.com/in/naveen-kumar-s" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/At-Naveen-kumar-2003" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://leetcode.com/u/naveenkumars200320/" target="_blank" title="LeetCode"><i class="fas fa-code"></i></a>
+            </div>
+            <p class="location"><i class="fas fa-map-marker-alt"></i> Coimbatore, Tamil Nadu</p>
+        </div>
+    </aside>
+
+    <!-- Mobile Menu Toggle -->
+    <button class="mobile-menu-toggle" onclick="toggleSidebar()">
+        <i class="fas fa-bars"></i>
+    </button>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+        
+        <!-- About Me Tab -->
+        <div id="about" class="tab-content active">
+            <div class="content-header">
+                <h1>About Me</h1>
+                <div class="header-line"></div>
+            </div>
+
+            <section class="content-section">
+                <h2><i class="fas fa-bullseye"></i> Career Objective</h2>
+                <p class="objective-text">With a strong interest in hands-on engineering and problem-solving, I am seeking a position in a technology-driven organization where I can apply my proficiency in C, foundational Python skills, and practical experience with STM32 microcontroller programming. I aim to contribute to embedded and hardware-software integration tasks while continuously improving my hardware knowledge.</p>
+            </section>
+
+            <section class="content-section">
+                <h2><i class="fas fa-graduation-cap"></i> Education</h2>
+                
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <h3>Master of Technology in Embedded Systems Engineering</h3>
+                                <span class="timeline-year">2024 - 2026</span>
+                            </div>
+                            <p class="institution">Amrita School of Engineering, Amrita Vishwa Vidyapeetham</p>
+                            <div class="grade-badge">CGPA: 8.45/10.0</div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <h3>Bachelor of Engineering in Electronics & Communication</h3>
+                                <span class="timeline-year">2021 - 2025</span>
+                            </div>
+                            <p class="institution">Bannari Amman Institute of Technology, Coimbatore</p>
+                            <p class="affiliation">Anna University</p>
+                            <div class="grade-badge">CGPA: 7.92/10.0</div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <h3>Higher Secondary Education (XII)</h3>
+                                <span class="timeline-year">2020 - 2021</span>
+                            </div>
+                            <p class="institution">K.G Matriculation & Higher Secondary School</p>
+                            <p class="affiliation">State Board of Tamil Nadu</p>
+                            <div class="grade-badge">95.14%</div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <h3>Secondary Education (X)</h3>
+                                <span class="timeline-year">2018 - 2019</span>
+                            </div>
+                            <p class="institution">Sakthi Vidhayalayaa Matriculation School</p>
+                            <p class="affiliation">State Board of Tamil Nadu</p>
+                            <div class="grade-badge">93.40%</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Skills Tab -->
+        <div id="skills" class="tab-content">
+            <div class="content-header">
+                <h1>Technical Skills</h1>
+                <div class="header-line"></div>
+            </div>
+
+            <section class="content-section">
+                <div class="skill-category">
+                    <h3><i class="fas fa-laptop-code"></i> Programming Languages</h3>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">C</span>
+                                <span class="skill-percentage">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Python</span>
+                                <span class="skill-percentage">70%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="80"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Machine Learning</span>
+                                <span class="skill-percentage">60%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="70"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3><i class="fas fa-microchip"></i> Microcontrollers & Hardware</h3>
+                    <div class="tech-tags">
+                        <span class="tech-tag">STM32F401RE (ARM Cortex-M4)</span>
+                        <span class="tech-tag">ESP32</span>
+                        <span class="tech-tag">ESP8266</span>
+                        <span class="tech-tag">Arduino</span>
+                        <span class="tech-tag">Raspberry Pi</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3><i class="fas fa-cogs"></i> Embedded Systems</h3>
+                    <div class="tech-tags">
+                        <span class="tech-tag">Bare-Metal Programming</span>
+                        <span class="tech-tag">RTOS (FreeRTOS)</span>
+                        <span class="tech-tag">Interrupt Handling</span>
+                        <span class="tech-tag">HAL</span>
+                        <span class="tech-tag">Firmware Development</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3><i class="fas fa-network-wired"></i> Communication Protocols</h3>
+                    <div class="tech-tags">
+                        <span class="tech-tag">I2C</span>
+                        <span class="tech-tag">UART</span>
+                        <span class="tech-tag">SPI</span>
+                        <span class="tech-tag">JSON</span>
+                        <span class="tech-tag">MQTT</span>
+                        <span class="tech-tag">HTTP</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3><i class="fas fa-tools"></i> Development Tools</h3>
+                    <div class="tech-tags">
+                        <span class="tech-tag">STM32CubeIDE</span>
+                        <span class="tech-tag">VS Code</span>
+                        <span class="tech-tag">Keil µVision</span>
+                        <span class="tech-tag">Git/GitHub</span>
+                        <span class="tech-tag">JTAG/ST-Link</span>
+                        <span class="tech-tag">Jupyter Notebook</span>
+                    </div>
+                </div>
+
+               
+            </section>
+        </div>
+
+        <!-- Projects Tab -->
+        <div id="projects" class="tab-content">
+            <div class="content-header">
+                <h1>Technical Projects</h1>
+                <div class="header-line"></div>
+            </div>
+
+            <section class="content-section">
+                <div class="project-card">
+                    <div class="project-number">01</div>
+                    <div class="project-content">
+                        <div class="project-title-row">
+                            <h3>Smart Pill Dispenser using STM32 with Real-time alerts</h3>
+                            <span class="project-date"><i class="far fa-calendar-alt"></i> July 2025 - Nov 2025</span>
+                        </div>
+                        <ul class="project-description">
+                            <li>Developed real-time embedded medication dispenser with scheduled interval-based dispensing for automated patient care</li>
+                            <li>Implemented STM32F401RE-based state machine tracking medication status (pending, taken, missed, delayed) with minute-precision using DS3231 RTC via I2C</li>
+                            <li>Designed JSON-based UART communication protocol enabling Python GUI integration for remote schedule updates and real-time monitoring</li>
+                        </ul>
+                        <div class="project-footer">
+                            <div class="tech-stack">
+                                <span class="tech-badge">STM32F401RE</span>
+                                <span class="tech-badge">DS3231 RTC</span>
+                                <span class="tech-badge">I2C</span>
+                                <span class="tech-badge">UART</span>
+                                <span class="tech-badge">JSON</span>
+                                <span class="tech-badge">Python</span>
+                            </div>
+                            <div class="project-role">
+                                <strong>Role:</strong> Solo Developer
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-number">02</div>
+                    <div class="project-content">
+                        <div class="project-title-row">
+                            <h3>Smart Safety Helmet with Edge AI & Multi-Sensor Fusion</h3>
+                            <span class="project-date"><i class="far fa-calendar-alt"></i> Aug 2025 - Nov 2025</span>
+                        </div>
+                        <ul class="project-description">
+                            <li>Designed intelligent wearable device for industrial workers to detect hazards in real-time and prevent workplace accidents</li>
+                            <li>Integrated six sensor types: MPU6050 IMU, MQ-2 gas sensor, DHT11, IR proximity, and flame detectors with ESP32 dual-core processing</li>
+                            <li>Implemented sensor fusion algorithms processing 100+ readings per minute using interrupt-driven architecture</li>
+                            <li>Deployed 8-bit quantized ML model using TensorFlow Lite Micro after comparing SVM, ANN, and 1D-CNN architectures</li>
+                            <li>Achieved 90.8% classification accuracy with 85% recall, reduced false alarms by 40%</li>
+                        </ul>
+                        <div class="project-footer">
+                            <div class="tech-stack">
+                                <span class="tech-badge">ESP32</span>
+                                <span class="tech-badge">MPU6050</span>
+                                <span class="tech-badge">TensorFlow Lite</span>
+                                <span class="tech-badge">Edge AI</span>
+                                <span class="tech-badge">Sensor Fusion</span>
+                            </div>
+                            <div class="project-role">
+                                <strong>Role:</strong> Solo Developer
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-number">03</div>
+                    <div class="project-content">
+                        <div class="project-title-row">
+                            <h3>AI-Powered Smart Image Background Remover</h3>
+                            <span class="project-date"><i class="far fa-calendar-alt"></i> Sep 2025 - Nov 2025</span>
+                        </div>
+                        <ul class="project-description">
+                            <li>Built cross-platform desktop application providing accessible alternative to expensive photo editing software</li>
+                            <li>Designed intuitive UI with drag-and-drop, customizable backgrounds, and batch processing capabilities</li>
+                            <li>Documented entire codebase using Sphinx for maintainability and collaboration</li>
+                        </ul>
+                        <div class="project-footer">
+                            <div class="tech-stack">
+                                <span class="tech-badge">Python</span>
+                                <span class="tech-badge">Tkinter</span>
+                                <span class="tech-badge">ttkbootstrap</span>
+                                <span class="tech-badge">Sphinx</span>
+                            </div>
+                            <div class="project-role">
+                                <strong>Role:</strong> Solo Developer
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-number">04</div>
+                    <div class="project-content">
+                        <div class="project-title-row">
+                            <h3>IoT-Based Aquatic Monitoring & Predictive Alert System</h3>
+                            <span class="project-date"><i class="far fa-calendar-alt"></i> Nov 2022 - Apr 2023</span>
+                        </div>
+                        <ul class="project-description">
+                            <li>Interfaced multiple sensors: pH sensor (±0.1 accuracy), DS18B20 temperature (±0.5°C), and ammonia sensor</li>
+                            <li>Connected to ThingSpeak cloud platform via ESP8266 using HTTP/MQTT protocols for remote monitoring</li>
+                            <li>Published research findings at ICMRI 2022 and filed patent for innovative monitoring approach</li>
+                        </ul>
+                        <div class="project-footer">
+                            <div class="tech-stack">
+                                <span class="tech-badge">Arduino</span>
+                                <span class="tech-badge">ESP8266</span>
+                                <span class="tech-badge">ThingSpeak</span>
+                                <span class="tech-badge">IoT</span>
+                                <span class="tech-badge">MQTT</span>
+                            </div>
+                            <div class="project-role">
+                                <strong>Role:</strong> Team Lead
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                                <div class="project-card">
+                    <div class="project-number">02</div>
+                    <div class="project-content">
+                        <div class="project-title-row">
+                            <h3>Smart Safety Helmet with Edge AI & Multi-Sensor Fusion</h3>
+                            <span class="project-date"><i class="far fa-calendar-alt"></i> Aug 2025 - Nov 2025</span>
+                        </div>
+                        <ul class="project-description">
+                            <li>Designed intelligent wearable device for industrial workers to detect hazards in real-time and prevent workplace accidents</li>
+                            <li>Integrated six sensor types: MPU6050 IMU, MQ-2 gas sensor, DHT11, IR proximity, and flame detectors with ESP32 dual-core processing</li>
+                            <li>Implemented sensor fusion algorithms processing 100+ readings per minute using interrupt-driven architecture</li>
+                            <li>Deployed 8-bit quantized ML model using TensorFlow Lite Micro after comparing SVM, ANN, and 1D-CNN architectures</li>
+                            <li>Achieved 90.8% classification accuracy with 85% recall, reduced false alarms by 40%</li>
+                        </ul>
+                        <div class="project-footer">
+                            <div class="tech-stack">
+                                <span class="tech-badge">ESP32</span>
+                                <span class="tech-badge">MPU6050</span>
+                                <span class="tech-badge">TensorFlow Lite</span>
+                                <span class="tech-badge">Edge AI</span>
+                                <span class="tech-badge">Sensor Fusion</span>
+                            </div>
+                            <div class="project-role">
+                                <strong>Role:</strong> Solo Developer
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                                <div class="project-card">
+                    <div class="project-number">02</div>
+                    <div class="project-content">
+                        <div class="project-title-row">
+                            <h3>Smart Safety Helmet with Edge AI & Multi-Sensor Fusion</h3>
+                            <span class="project-date"><i class="far fa-calendar-alt"></i> Aug 2025 - Nov 2025</span>
+                        </div>
+                        <ul class="project-description">
+                            <li>Designed intelligent wearable device for industrial workers to detect hazards in real-time and prevent workplace accidents</li>
+                            <li>Integrated six sensor types: MPU6050 IMU, MQ-2 gas sensor, DHT11, IR proximity, and flame detectors with ESP32 dual-core processing</li>
+                            <li>Implemented sensor fusion algorithms processing 100+ readings per minute using interrupt-driven architecture</li>
+                            <li>Deployed 8-bit quantized ML model using TensorFlow Lite Micro after comparing SVM, ANN, and 1D-CNN architectures</li>
+                            <li>Achieved 90.8% classification accuracy with 85% recall, reduced false alarms by 40%</li>
+                        </ul>
+                        <div class="project-footer">
+                            <div class="tech-stack">
+                                <span class="tech-badge">ESP32</span>
+                                <span class="tech-badge">MPU6050</span>
+                                <span class="tech-badge">TensorFlow Lite</span>
+                                <span class="tech-badge">Edge AI</span>
+                                <span class="tech-badge">Sensor Fusion</span>
+                            </div>
+                            <div class="project-role">
+                                <strong>Role:</strong> Solo Developer
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                                <div class="project-card">
+                    <div class="project-number">02</div>
+                    <div class="project-content">
+                        <div class="project-title-row">
+                            <h3>Smart Safety Helmet with Edge AI & Multi-Sensor Fusion</h3>
+                            <span class="project-date"><i class="far fa-calendar-alt"></i> Aug 2025 - Nov 2025</span>
+                        </div>
+                        <ul class="project-description">
+                            <li>Designed intelligent wearable device for industrial workers to detect hazards in real-time and prevent workplace accidents</li>
+                            <li>Integrated six sensor types: MPU6050 IMU, MQ-2 gas sensor, DHT11, IR proximity, and flame detectors with ESP32 dual-core processing</li>
+                            <li>Implemented sensor fusion algorithms processing 100+ readings per minute using interrupt-driven architecture</li>
+                            <li>Deployed 8-bit quantized ML model using TensorFlow Lite Micro after comparing SVM, ANN, and 1D-CNN architectures</li>
+                            <li>Achieved 90.8% classification accuracy with 85% recall, reduced false alarms by 40%</li>
+                        </ul>
+                        <div class="project-footer">
+                            <div class="tech-stack">
+                                <span class="tech-badge">ESP32</span>
+                                <span class="tech-badge">MPU6050</span>
+                                <span class="tech-badge">TensorFlow Lite</span>
+                                <span class="tech-badge">Edge AI</span>
+                                <span class="tech-badge">Sensor Fusion</span>
+                            </div>
+                            <div class="project-role">
+                                <strong>Role:</strong> Solo Developer
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                                <div class="project-card">
+                    <div class="project-number">02</div>
+                    <div class="project-content">
+                        <div class="project-title-row">
+                            <h3>Smart Safety Helmet with Edge AI & Multi-Sensor Fusion</h3>
+                            <span class="project-date"><i class="far fa-calendar-alt"></i> Aug 2025 - Nov 2025</span>
+                        </div>
+                        <ul class="project-description">
+                            <li>Designed intelligent wearable device for industrial workers to detect hazards in real-time and prevent workplace accidents</li>
+                            <li>Integrated six sensor types: MPU6050 IMU, MQ-2 gas sensor, DHT11, IR proximity, and flame detectors with ESP32 dual-core processing</li>
+                            <li>Implemented sensor fusion algorithms processing 100+ readings per minute using interrupt-driven architecture</li>
+                            <li>Deployed 8-bit quantized ML model using TensorFlow Lite Micro after comparing SVM, ANN, and 1D-CNN architectures</li>
+                            <li>Achieved 90.8% classification accuracy with 85% recall, reduced false alarms by 40%</li>
+                        </ul>
+                        <div class="project-footer">
+                            <div class="tech-stack">
+                                <span class="tech-badge">ESP32</span>
+                                <span class="tech-badge">MPU6050</span>
+                                <span class="tech-badge">TensorFlow Lite</span>
+                                <span class="tech-badge">Edge AI</span>
+                                <span class="tech-badge">Sensor Fusion</span>
+                            </div>
+                            <div class="project-role">
+                                <strong>Role:</strong> Solo Developer
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Contact Tab -->
+        <div id="contact" class="tab-content">
+            <div class="content-header">
+                <h1>Get In Touch</h1>
+                <div class="header-line"></div>
+            </div>
+
+            <section class="content-section">
+                <p class="contact-intro">Feel free to reach out for collaborations, opportunities, or just a friendly chat about embedded systems and technology!</p>
+
+                <div class="contact-grid">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <h3>Phone</h3>
+                        <a href="tel:+919655547920">+91-9655547920</a>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h3>Email</h3>
+                        <a href="mailto:naveenkumars200320@gmail.com">naveenkumars200320@gmail.com</a>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fab fa-linkedin"></i>
+                        </div>
+                        <h3>LinkedIn</h3>
+                        <a href="https://linkedin.com/in/naveen-kumar-s" target="_blank">linkedin.com/in/naveen-kumar-s</a>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fab fa-github"></i>
+                        </div>
+                        <h3>GitHub</h3>
+                        <a href="https://github.com/At-Naveen-kumar-2003" target="_blank">github.com/At-Naveen-kumar-2003</a>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3>LeetCode</h3>
+                        <a href="https://leetcode.com/u/naveenkumars200320/" target="_blank">LeetCode Profile</a>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h3>Location</h3>
+                        <p>Coimbatore, Tamil Nadu, India</p>
+                    </div>
+                </div>
+
+
+                <div class="quote-section">
+                    <i class="fas fa-quote-left"></i>
+                    <p>"Passionate about creating innovative embedded solutions that make a real-world impact"</p>
+                    <i class="fas fa-quote-right"></i>
+                </div>
+            </section>
+        </div>
+
+    </main>
+
+    <script>
+        function openTab(evt, tabName) {
+            // Hide all tab contents
+            const tabContents = document.getElementsByClassName("tab-content");
+            for (let i = 0; i < tabContents.length; i++) {
+                tabContents[i].classList.remove("active");
+            }
+
+            // Remove active class from all nav items
+            const navItems = document.getElementsByClassName("nav-item");
+            for (let i = 0; i < navItems.length; i++) {
+                navItems[i].classList.remove("active");
+            }
+
+            // Show current tab and add active class
+            document.getElementById(tabName).classList.add("active");
+            evt.currentTarget.classList.add("active");
+
+            // Close sidebar on mobile after selection
+            if (window.innerWidth <= 768) {
+                document.querySelector('.sidebar').classList.remove('active');
+            }
+        }
+
+        function toggleSidebar() {
+            document.querySelector('.sidebar').classList.toggle('active');
+        }
+
+        // Animate skill bars when Skills tab is opened
+        document.addEventListener('DOMContentLoaded', function() {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const progressBars = entry.target.querySelectorAll('.skill-progress');
+                        progressBars.forEach(bar => {
+                            const progress = bar.getAttribute('data-progress');
+                            bar.style.width = progress + '%';
+                        });
+                    }
+                });
+            }, { threshold: 0.5 });
+
+            const skillsTab = document.getElementById('skills');
+            if (skillsTab) {
+                observer.observe(skillsTab);
+            }
+        });
+
+        // Close sidebar when clicking outside on mobile
+        document.addEventListener('click', function(event) {
+            const sidebar = document.querySelector('.sidebar');
+            const menuToggle = document.querySelector('.mobile-menu-toggle');
+            
+            if (window.innerWidth <= 768 && 
+                !sidebar.contains(event.target) && 
+                !menuToggle.contains(event.target)) {
+                sidebar.classList.remove('active');
+            }
+        });
+    </script>
+</body>
+</html>
